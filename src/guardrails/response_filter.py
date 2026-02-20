@@ -23,3 +23,7 @@ class ResponseFilter:
     def _generate_fallback(self) -> str:
         """Generate fallback response."""
         return "I'm not confident in this response. Please rephrase your question."
+
+# Audit logging
+def log_filtered_response(response, reason):
+    pass
